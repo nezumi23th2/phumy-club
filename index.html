@@ -1,0 +1,189 @@
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Các câu lạc bộ tại trường THPT Phú Mỹ</title>
+
+<style>
+:root{
+  --main:#0b5ed7;
+  --light:#f4f8ff;
+  --dark:#083b8a;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background: var(--light);
+}
+
+/* ===== BANNER ===== */
+.banner{
+  height: 60vh;
+  background: 
+    linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),
+    url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1");
+  background-size: cover;
+  background-position: center;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+}
+
+.banner h1{
+  font-size:48px;
+  letter-spacing:2px;
+}
+
+/* ===== SECTION ===== */
+.section{
+  display:flex;
+  align-items:center;
+  padding:60px 10%;
+  gap:40px;
+  transition:.3s;
+}
+
+.section:nth-child(even){
+  flex-direction: row-reverse;
+  background:white;
+}
+
+/* IMAGE */
+.img-box{
+  flex:1;
+  overflow:hidden;
+  border-radius:16px;
+  position:relative;
+}
+
+.img-box img{
+  width:100%;
+  height:320px;
+  object-fit:cover;
+  transition:.4s;
+}
+
+.img-box::after{
+  content: attr(data-src);
+  position:absolute;
+  bottom:0;
+  left:0;
+  right:0;
+  background:rgba(0,0,0,.6);
+  color:white;
+  font-size:13px;
+  padding:6px;
+  opacity:0;
+  transition:.3s;
+}
+
+.img-box:hover::after{
+  opacity:1;
+}
+
+.img-box:hover img{
+  transform: scale(1.08);
+}
+
+/* TEXT */
+.text-box{
+  flex:1;
+}
+
+.text-box h2 a{
+  text-decoration:none;
+  color:var(--main);
+  font-size:28px;
+  transition:.3s;
+}
+
+.text-box h2 a:hover{
+  color:var(--dark);
+}
+
+.text-box p{
+  margin-top:15px;
+  line-height:1.6;
+  color:#333;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  background:var(--dark);
+  color:white;
+  padding:30px 10%;
+  text-align:center;
+  margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+  <div class="banner-content">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9Gtcl1hiD7JIa3Wbl_wjrApkeNdgirqd22w&s" alt="Logo trường">
+    <h1>CÁC CÂU LẠC BỘ<br>TẠI TRƯỜNG THPT PHÚ MỸ</h1>
+  </div>
+</div>
+
+
+<!-- CLB SÁCH -->
+<div class="section">
+  <div class="img-box" data-src="https://scontent.fsgn2-8.fna.fbcdn.net/v/t39.30808-6/557211606_1388347119963724_1747224601254125057_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=hnOZ7ripKekQ7kNvwGDXnnm&_nc_oc=AdmA0ygk4GlyqxiSXTkF5XylIDhzbqFyocmuO50wjCcfsOvvjOC3z2g6n7ILaHKeOj_5PoLhEbsb8mbt95pt7o3v&_nc_zt=23&_nc_ht=scontent.fsgn2-8.fna&_nc_gid=Kc92CJo5tvC7_7t4qLjDLA&oh=00_AfvpZ6IMbKbg0pWaH9ejze-TqdCnNcqjcanV6U3w1u84tw&oe=69896334">
+    <img src="https://scontent.fsgn2-8.fna.fbcdn.net/v/t39.30808-6/557211606_1388347119963724_1747224601254125057_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=hnOZ7ripKekQ7kNvwGDXnnm&_nc_oc=AdmA0ygk4GlyqxiSXTkF5XylIDhzbqFyocmuO50wjCcfsOvvjOC3z2g6n7ILaHKeOj_5PoLhEbsb8mbt95pt7o3v&_nc_zt=23&_nc_ht=scontent.fsgn2-8.fna&_nc_gid=Kc92CJo5tvC7_7t4qLjDLA&oh=00_AfvpZ6IMbKbg0pWaH9ejze-TqdCnNcqjcanV6U3w1u84tw&oe=69896334">
+  </div>
+  <div class="text-box">
+    <h2><a href="sach.html">📚CLB SÁCH</a></h2>
+    <p>Nơi nuôi dưỡng văn hoá đọc, chia sẻ những cuốn sách hay, rèn luyện tư duy và khả năng diễn đạt trở nên tốt hơn.</p>
+  </div>
+</div>
+
+<!-- CLB CẦU LÔNG -->
+<div class="section">
+  <div class="img-box" data-src="https://scontent.fsgn2-4.fna.fbcdn.net/v/t39.30808-6/481195880_122212087058226096_4410540103940767256_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_ohc=87FZglP4GH4Q7kNvwGFXucQ&_nc_oc=AdnUI859c8VAjtjHQigYti7JH8ODZgWkK8kIqmgeXJBuImZO07WUBcRO7xKkNvls_jLsyKBN7fF3vkfkbgsldzSO&_nc_zt=23&_nc_ht=scontent.fsgn2-4.fna&_nc_gid=lI-Ha_6O3dZYGH_0EbzKDg&oh=00_AfvkAMGYDQdMW7W_kC3slyVvDG1T6_44aOB3YFDBhdmY_A&oe=69895408">
+    <img src="https://scontent.fsgn2-4.fna.fbcdn.net/v/t39.30808-6/481195880_122212087058226096_4410540103940767256_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_ohc=87FZglP4GH4Q7kNvwGFXucQ&_nc_oc=AdnUI859c8VAjtjHQigYti7JH8ODZgWkK8kIqmgeXJBuImZO07WUBcRO7xKkNvls_jLsyKBN7fF3vkfkbgsldzSO&_nc_zt=23&_nc_ht=scontent.fsgn2-4.fna&_nc_gid=lI-Ha_6O3dZYGH_0EbzKDg&oh=00_AfvkAMGYDQdMW7W_kC3slyVvDG1T6_44aOB3YFDBhdmY_A&oe=69895408">
+  </div>
+  <div class="text-box">
+    <h2><a href="caulong.html">🏸CLB CẦU LÔNG</a></h2>
+    <p>Giúp cho chúng ta rèn luyện sức khỏe, tinh thần thể thao và giao lưu học sinh năng động.Bộc lộ được tài năng của bản thân.</p>
+  </div>
+</div>
+
+<!-- CLB DANCE -->
+<div class="section">
+  <div class="img-box" data-src="https://scontent.fsgn2-7.fna.fbcdn.net/v/t39.30808-6/567034158_1403200601808938_3512867601035609392_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=u-Yy4zz7HwcQ7kNvwEIzv0i&_nc_oc=AdlIodpKxsVTwCCbp4nnyxIZP3SVsMhJJ0cUKTkvVM15XlVHLjkLRcMlB0TSfJdggf_kwEFoqS94VT_g1dGam-m1&_nc_zt=23&_nc_ht=scontent.fsgn2-7.fna&_nc_gid=i7T7HfmggIliRFHDQFceug&oh=00_Afv2xCJxx5XCTwC4x5ZtwlHXdKYbVPXpNecM8LDPLYF0IQ&oe=69896FE5">
+    <img src="https://scontent.fsgn2-7.fna.fbcdn.net/v/t39.30808-6/567034158_1403200601808938_3512867601035609392_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=u-Yy4zz7HwcQ7kNvwEIzv0i&_nc_oc=AdlIodpKxsVTwCCbp4nnyxIZP3SVsMhJJ0cUKTkvVM15XlVHLjkLRcMlB0TSfJdggf_kwEFoqS94VT_g1dGam-m1&_nc_zt=23&_nc_ht=scontent.fsgn2-7.fna&_nc_gid=i7T7HfmggIliRFHDQFceug&oh=00_Afv2xCJxx5XCTwC4x5ZtwlHXdKYbVPXpNecM8LDPLYF0IQ&oe=69896FE5">
+  </div>
+  <div class="text-box">
+    <h2><a href="dance.html">💃CLB DANCE</a></h2>
+    <p>Là không gian thể hiện cá tính, đam mê vũ đạo và sáng tạo nghệ thuật.Bắt kịp được xu thế hiện đại hiện nay.</p>
+  </div>
+</div>
+
+<!-- CLB VÒNG TAY YÊU THƯƠNG -->
+<div class="section">
+  <div class="img-box" data-src="https://scontent.fsgn2-4.fna.fbcdn.net/v/t39.30808-6/489095445_1067269525441633_1669910521373205129_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0CMpdVAY8yYQ7kNvwHZA-rY&_nc_oc=AdmV7UIm26QrK-bzFvpnH3wss9Wj80rfGVAEf4xC0GiIqJ2tNlj6ruEQCOV5q1USzDIyua0bP6VDFMmUnUoljr8c&_nc_zt=23&_nc_ht=scontent.fsgn2-4.fna&_nc_gid=kYAvJ3hn1j3re_Xdt-JDbg&oh=00_AfsU9EQjgXPaG2vcW3HAJY4zr8gYI5Kt3uA6P90tQEpgJw&oe=69895A6B">
+    <img src="https://scontent.fsgn2-4.fna.fbcdn.net/v/t39.30808-6/489095445_1067269525441633_1669910521373205129_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0CMpdVAY8yYQ7kNvwHZA-rY&_nc_oc=AdmV7UIm26QrK-bzFvpnH3wss9Wj80rfGVAEf4xC0GiIqJ2tNlj6ruEQCOV5q1USzDIyua0bP6VDFMmUnUoljr8c&_nc_zt=23&_nc_ht=scontent.fsgn2-4.fna&_nc_gid=kYAvJ3hn1j3re_Xdt-JDbg&oh=00_AfsU9EQjgXPaG2vcW3HAJY4zr8gYI5Kt3uA6P90tQEpgJw&oe=69895A6B">
+  </div>
+  <div class="text-box">
+    <h2><a href="vongtay.html">❤️CLB VÒNG TAY YÊU THƯƠNG</a></h2>
+    <p>Nơi lan toả tình yêu thương, tổ chức hoạt động thiện nguyện và giúp đỡ cộng đồng trong địa phương.</p>
+  </div>
+</div>
+
+<footer>
+  <p> Lê Thị Thu Hằng • Lớp 12a9 • Stt: 12</p>
+</footer>
+
+</body>
+</html>

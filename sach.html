@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>CLB Sách</title>
+
+<style>
+:root{
+  --main:#0b5ed7;
+  --light:#f4f8ff;
+  --dark:#083b8a;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:var(--light);
+}
+
+/* HEADER */
+header{
+  background:var(--main);
+  color:white;
+  padding:30px;
+  text-align:center;
+}
+
+/* CONTENT */
+main{
+  width:85%;
+  margin:40px auto;
+  background:white;
+  padding:30px;
+  border-radius:18px;
+}
+
+main p{
+  line-height:1.7;
+  margin-bottom:25px;
+}
+
+/* GALLERY */
+.gallery{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:20px;
+}
+
+.gallery img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:14px;
+  transition:.4s;
+}
+
+.gallery img:hover{
+  transform: scale(1.08);
+  box-shadow:0 12px 25px rgba(0,0,0,.25);
+}
+
+/* BACK */
+.back{
+  display:inline-block;
+  margin-top:30px;
+  text-decoration:none;
+  color:var(--dark);
+  font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>📚 CÂU LẠC BỘ SÁCH</h1>
+</header>
+
+<main>
+  <p>
+    Câu lạc bộ Sách là nơi nuôi dưỡng văn hoá đọc,
+    chia sẻ tri thức và rèn luyện khả năng tư duy,
+    diễn đạt cho học sinh trường THPT Phú Mỹ.
+  </p>
+
+  <!-- 6 ẢNH -->
+  <div class="gallery">
+    <img src="https://scontent.fsgn2-11.fna.fbcdn.net/v/t39.30808-6/561336940_1421997469932022_436741675006628986_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=127cfc&_nc_ohc=BOod2UiXJ5cQ7kNvwFmWmln&_nc_oc=AdnyVo_QIVL-vY9f_7fumDzSCbiGY7qlf_LiKljpOKEYRz8THg-SRZwSXyObRlHvQMkNK88pV4NdYbmBdO3oI6FF&_nc_zt=23&_nc_ht=scontent.fsgn2-11.fna&_nc_gid=sA6CSTBllK5bIb5uT9xb-g&oh=00_AftG5uHL0Tow7KwTY9fMI3uTrgquYRbBxWiAij4u0fPfuw&oe=698970EC">
+    <img src="https://scontent.fsgn2-3.fna.fbcdn.net/v/t39.30808-6/557725075_1388349936630109_1807159399746473660_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=mg9QuDLmSb4Q7kNvwFEF4Vq&_nc_oc=AdnQ_Xpbr06i24TXij-ArjO2_XvPK1EEIFUeZ5SJWhs12CerbN_vqQK0dUZg3uBVVhv7OESCOsndt6YKBFOkJBhF&_nc_zt=23&_nc_ht=scontent.fsgn2-3.fna&_nc_gid=ylCxFw-FKV_GiL7jym4dfg&oh=00_Afsh5SG_P8w5p5DTJIPOfvYFXex27lmnyhUqexljrc44AQ&oe=6989624C">
+    <img src="https://scontent.fsgn2-10.fna.fbcdn.net/v/t39.30808-6/487052390_1214463760685395_3155886299632388941_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=127cfc&_nc_ohc=WtHG0z6VbZQQ7kNvwENl9Le&_nc_oc=Adn1qaCsRNyLOHoAZ3q8fzkmDDYnjMVySniTm84itmGSJbSTnE4r3JgWYsFZyRllsepzkxY0JFtYUp1M02Jp1SLk&_nc_zt=23&_nc_ht=scontent.fsgn2-10.fna&_nc_gid=NLW7VFYMLqHnRzd7rP5wdA&oh=00_AftXmyKB1ngGZU7MVHfsVVrl-HSgkQ6JK_7BLvCjOMZPnQ&oe=69897903">
+    <img src="https://scontent.fsgn2-9.fna.fbcdn.net/v/t39.30808-6/498567708_1262492212549216_6478081713279093142_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=lYRodVPJA2QQ7kNvwFgltuW&_nc_oc=AdlwJCTlykygmhlqa64T6ity4AWCllB7QPPCyczxrlLJcxT7wjQg3xrwopIWKH1X-CYE85jN6-j_ezsAbTbe3pcN&_nc_zt=23&_nc_ht=scontent.fsgn2-9.fna&_nc_gid=QovTuQS0kJ6Ih6tB6lr1jA&oh=00_AfsS88w9E_PZroI6NFE037JB3pzb1-7E66cW2zqv6m3quA&oe=69897528">
+    <img src="https://scontent.fsgn2-8.fna.fbcdn.net/v/t39.30808-6/471282587_1339743797407163_5013380969251298991_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=127cfc&_nc_ohc=lFKnqjj22nYQ7kNvwEckJyk&_nc_oc=AdkEgLLXMQ8tWLoXet8q7aTAxlelupjJ7qvF24JBXb3pPe5Ei-PRBbnOo3RDKSML6vpv2cKL053YymX9bwEaYh7i&_nc_zt=23&_nc_ht=scontent.fsgn2-8.fna&_nc_gid=AZGDSyD8fmxAuX-piNjv8g&oh=00_AftGrTpLsdsP3xq2zvEe95d1Qnk5IvZd86AyzK_GqBUAnw&oe=6989918B">
+    <img src="https://scontent.fsgn2-5.fna.fbcdn.net/v/t39.30808-6/470168175_1334929711221905_6908059909950140849_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=127cfc&_nc_ohc=im0SZbsdm-EQ7kNvwFYK9VK&_nc_oc=Admjvn8zr-Gvw7ym64UhSArXx2jjahE7wI0TkqWe3QrU6dODAp7SFIXNcTK8vRJ1LbLSHO3c4OhCjw0-48r7Ijl6&_nc_zt=23&_nc_ht=scontent.fsgn2-5.fna&_nc_gid=q10hK5Gk5gQe8FAs3NCHmg&oh=00_Afsdv21jJBVVEAyzOoGSv2d8zA0ZIlajU9cuVmK2Je4Eag&oe=69898842">
+  </div>
+  <a class="back" href="index.html">← Quay về trang chính</a>
+</main>
+
+</body>
+</html>
